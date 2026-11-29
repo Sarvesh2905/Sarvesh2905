@@ -1,62 +1,27 @@
 {
   "username": "Sarvesh2905",
-  "generated_at": "2026-11-28T15:36:42+00:00",
+  "generated_at": "2026-11-29T15:37:58+00:00",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 2936,
-  "active_days": 100,
+  "total_contributions": 2966,
+  "active_days": 101,
   "current_streak": {
-    "length": 83,
+    "length": 84,
     "start": "2026-09-07",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "longest_streak": {
-    "length": 83,
+    "length": 84,
     "start": "2026-09-07",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "best_day": {
     "date": "2026-11-23",
     "count": 101
   },
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1864,17 +1829,22 @@
     },
     {
       "date": "2026-11-26",
-      "count": 80,
+      "count": 52,
       "level": 4
     },
     {
       "date": "2026-11-27",
-      "count": 58,
+      "count": 55,
       "level": 4
     },
     {
       "date": "2026-11-28",
-      "count": 50,
+      "count": 51,
+      "level": 4
+    },
+    {
+      "date": "2026-11-29",
+      "count": 60,
       "level": 4
     }
   ]
